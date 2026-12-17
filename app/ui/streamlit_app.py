@@ -65,7 +65,5 @@ if st.button("Sor", disabled=len(question.strip()) < 3):
         if result["sources"]:
             st.subheader("Kaynaklar")
             for src in result["sources"]:
-                with st.expander(
-                    f"{src['filename']} · s.{src['page']} (ilgi {src['score']:.2f})"
-                ):
+                with st.expander(f"{src['filename']} · s.{src['page']} (ilgi {src['score']:.2f})"):
                     st.write(src["snippet"])

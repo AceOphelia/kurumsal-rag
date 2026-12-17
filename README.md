@@ -2,7 +2,7 @@
 
 PDF belgelerinizi yükleyin, doğal dilde soru sorun; sistem cevabı **hangi belgenin hangi sayfasından** bulduğunu kaynak göstererek verir. API anahtarı olmadan da çalışır.
 
-![CI](https://github.com/Aldoero/kurumsal-rag/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/AceOphelia/kurumsal-rag/actions/workflows/ci.yml/badge.svg)
 
 ## Özellikler
 
